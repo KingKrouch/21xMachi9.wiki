@@ -2,11 +2,11 @@
 
 By default, Daemon x Machina is pillarboxed to a 16:9 aspect ratio, and uses Vert- FOV Scaling, which gets in the way of the game working properly on ultrawide displays (or anything wider or slimmer than 16:9 Widescreen). This plugin/mod mostly fixes this issue.
 
-#### Standard 16:9 Screenshot:
+Standard 16:9 Screenshot:
 
 ![Standard 16:9 Screenshot](https://i.imgur.com/F4xhx7d.png)
 
-#### 21:9 Ultrawide Screenshot with 21xMachi9
+21:9 Ultrawide Screenshot with 21xMachi9
 
 ![21:9 Ultrawide Screenshot with 21xMachi9](https://i.imgur.com/Z5Ucwbu.jpg)
 
